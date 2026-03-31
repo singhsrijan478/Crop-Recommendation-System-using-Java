@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop Recommendation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌱 Crop Recommendation System</h1>
+
+        <input type="text" id="city" placeholder="Enter City" />
+
+        <select id="soil">
+            <option value="Loamy">Loamy</option>
+            <option value="Clay">Clay</option>
+            <option value="Sandy">Sandy</option>
+        </select>
+
+        <button onclick="getRecommendation()">Get Recommendation</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
